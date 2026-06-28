@@ -283,6 +283,10 @@ class HomewrksHandler(SimpleHTTPRequestHandler):
 
 if __name__ == "__main__":
     init_db()
-    server = ThreadingHTTPServer(("127.0.0.1", 8060), HomewrksHandler)
-    print("Homewrks running at http://127.0.0.1:8060/")
+
+    PORT = int(os.environ.get("PORT", 8060))
+    server = ThreadingHTTPServer(("0.0.0.0", PORT), HomewrksHandler)
+
+    print(f"Homewrks running at http://0.0.0.0:{PORT}/")
+
     server.serve_forever()
