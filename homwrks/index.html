@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Homewrks</title>
+    <link rel="stylesheet" href="css/style.css?v=20260701-22">
+    <link rel="icon" href="favicon.svg">
+</head>
+
+<body class="home-page">
+
+<main class="container home">
+
+    <p class="eyebrow">Language practice</p>
+    <h1>Homewrks</h1>
+    <p class="intro">Escolha um idioma e pratique com atividades rápidas, feedback imediato e progresso visível.</p>
+
+    <section class="auth-panel" id="authPanel">
+        <h2 id="authTitle">Entrar</h2>
+        <form class="auth-form" id="authForm">
+            <input id="nameField" name="name" type="text" placeholder="Nome do aluno">
+            <input name="email" type="email" placeholder="Email" required>
+            <input name="password" type="password" placeholder="Senha" minlength="6" required>
+            <button class="primary-action" id="authSubmit" type="submit">Entrar</button>
+        </form>
+        <button class="text-button" id="authToggle" type="button">Criar nova conta</button>
+        <p class="form-message" id="authMessage"></p>
+    </section>
+
+    <section id="appPanel" style="display:none;">
+        <div class="user-bar">
+            <span>Olá, <strong id="userName"></strong></span>
+            <div class="settings-control" id="homeSettingsControl">
+                <button id="homeSettingsToggle" type="button" class="settings-toggle" aria-label="Abrir configurações" aria-haspopup="true" aria-expanded="false">⚙</button>
+                <div id="homeSettingsMenu" class="settings-menu" hidden>
+                    <strong class="settings-title">Configurações</strong>
+                    <button type="button" data-settings-action="logout">Sair</button>
+                </div>
+            </div>
+        </div>
+
+        <section class="language-grid" aria-label="Select language">
+        <button class="language-card" data-language="en" onclick="goEnglish()">
+            <span class="flag">🇺🇸</span>
+            <span>
+                <strong>English</strong>
+                <span class="language-progress"><span></span></span>
+                <em class="language-progress-label">0% · 0/0</em>
+            </span>
+        </button>
+
+        <button class="language-card" data-language="fr" onclick="goFrench()">
+            <span class="flag">🇫🇷</span>
+            <span>
+                <strong>Français</strong>
+                <span class="language-progress"><span></span></span>
+                <em class="language-progress-label">0% · 0/0</em>
+            </span>
+        </button>
+
+        <button class="language-card" data-language="es" onclick="goSpanish()">
+            <span class="flag">🇪🇸</span>
+            <span>
+                <strong>Español</strong>
+                <span class="language-progress"><span></span></span>
+                <em class="language-progress-label">0% · 0/0</em>
+            </span>
+        </button>
+
+        <button class="language-card dictionary-home-card" onclick="goDictionary()">
+            <span class="flag">📘</span>
+            <span>
+                <strong>Tradutor</strong>
+                <small>Traduza frases, veja significados e ouça áudio</small>
+            </span>
+        </button>
+    </section>
+    </section>
+
+</main>
+
+<script src="js/api.js?v=20260701-22"></script>
+<script src="js/auth.js?v=20260701-22"></script>
+<script>
+function goEnglish() {
+    window.location.href = "english.html?v=20260701-22";
+}
+
+function goFrench() {
+    window.location.href = "french.html?v=20260701-22";
+}
+
+function goSpanish() {
+    window.location.href = "spanish.html?v=20260701-22";
+}
+
+function goDictionary() {
+    window.location.href = "dictionary.html?v=20260701-22";
+}
+</script>
+
+</body>
+</html>

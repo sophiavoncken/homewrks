@@ -1,0 +1,1946 @@
+[
+  {
+    "key": "wh",
+    "language": "en",
+    "level": "A1",
+    "title": "WH Questions",
+    "description": "Choose the right question word.",
+    "question_count": 17,
+    "order_index": 1
+  },
+  {
+    "key": "verb",
+    "language": "en",
+    "level": "A1",
+    "title": "Verb To Be",
+    "description": "Practice am, is and are.",
+    "question_count": 20,
+    "order_index": 2
+  },
+  {
+    "key": "negative",
+    "language": "en",
+    "level": "A1",
+    "title": "Negative Sentences",
+    "description": "Build negative sentences with to be.",
+    "question_count": 15,
+    "order_index": 3
+  },
+  {
+    "key": "questions",
+    "language": "en",
+    "level": "A1",
+    "title": "Questions with To Be",
+    "description": "Turn sentences into questions.",
+    "question_count": 15,
+    "order_index": 4
+  },
+  {
+    "key": "pronouns",
+    "language": "en",
+    "level": "A1",
+    "title": "Pronouns",
+    "description": "Use he, she and it correctly.",
+    "question_count": 15,
+    "order_index": 5
+  },
+  {
+    "key": "thisthat",
+    "language": "en",
+    "level": "A1",
+    "title": "This / That",
+    "description": "Pick this or that by distance.",
+    "question_count": 15,
+    "order_index": 6
+  },
+  {
+    "key": "articles",
+    "language": "en",
+    "level": "A1",
+    "title": "A / An / The",
+    "description": "Choose the best article.",
+    "question_count": 12,
+    "order_index": 7
+  },
+  {
+    "key": "plurals",
+    "language": "en",
+    "level": "A1",
+    "title": "Singular / Plural",
+    "description": "Practice regular and irregular plurals.",
+    "question_count": 10,
+    "order_index": 8
+  },
+  {
+    "key": "numbers_en",
+    "language": "en",
+    "level": "A1",
+    "title": "Numbers 1-20",
+    "description": "Recognize and write basic numbers.",
+    "question_count": 5,
+    "order_index": 9
+  },
+  {
+    "key": "family_en",
+    "language": "en",
+    "level": "A1",
+    "title": "Family",
+    "description": "Learn close family words.",
+    "question_count": 5,
+    "order_index": 10
+  },
+  {
+    "key": "classroom_en",
+    "language": "en",
+    "level": "A1",
+    "title": "Classroom Objects",
+    "description": "Name useful school objects.",
+    "question_count": 5,
+    "order_index": 11
+  },
+  {
+    "key": "prepositions_en",
+    "language": "en",
+    "level": "A1",
+    "title": "Prepositions",
+    "description": "Use in, on, under and next to.",
+    "question_count": 5,
+    "order_index": 12
+  },
+  {
+    "key": "days_en",
+    "language": "en",
+    "level": "A1",
+    "title": "Days of the Week",
+    "description": "Practice days and order.",
+    "question_count": 5,
+    "order_index": 13
+  },
+  {
+    "key": "present_simple_en",
+    "language": "en",
+    "level": "A1",
+    "title": "Present Simple",
+    "description": "Build short daily routine sentences.",
+    "question_count": 5,
+    "order_index": 14
+  },
+  {
+    "key": "food_en",
+    "language": "en",
+    "level": "A1",
+    "title": "Food",
+    "description": "Practice common food vocabulary.",
+    "question_count": 5,
+    "order_index": 15
+  },
+  {
+    "key": "sentence_builder_en",
+    "language": "en",
+    "level": "A1",
+    "title": "Sentence Builder",
+    "description": "Tap words into the correct order.",
+    "question_count": 5,
+    "order_index": 16
+  },
+  {
+    "key": "listening_lab_en",
+    "language": "en",
+    "level": "A1",
+    "title": "Listening Lab",
+    "description": "Listen, type, match and build phrases.",
+    "question_count": 5,
+    "order_index": 17
+  },
+  {
+    "key": "mini_dialogues_en",
+    "language": "en",
+    "level": "A1",
+    "title": "Mini Dialogues",
+    "description": "Practice short real classroom exchanges.",
+    "question_count": 5,
+    "order_index": 18
+  },
+  {
+    "key": "word_families_en",
+    "language": "en",
+    "level": "A1",
+    "title": "Word Families",
+    "description": "Classify and connect vocabulary groups.",
+    "question_count": 5,
+    "order_index": 19
+  },
+  {
+    "key": "smart_review_en",
+    "language": "en",
+    "level": "A1",
+    "title": "Smart Review",
+    "description": "Mixed challenge with articles, order and pairs.",
+    "question_count": 5,
+    "order_index": 20
+  },
+  {
+    "key": "translation_match_en",
+    "language": "en",
+    "level": "A1",
+    "title": "Portuguese Match Game",
+    "description": "Connect Portuguese words to English words.",
+    "question_count": 5,
+    "order_index": 21
+  },
+  {
+    "key": "path_en_a2",
+    "language": "en",
+    "level": "A2",
+    "title": "A2 · Daily routines",
+    "description": "Mixed path with listening, match, writing and quiz for daily routines.",
+    "question_count": 18,
+    "order_index": 22
+  },
+  {
+    "key": "path_en_b1",
+    "language": "en",
+    "level": "B1",
+    "title": "B1 · Opinions and experiences",
+    "description": "Mixed path with listening, match, writing and quiz for opinions and experiences.",
+    "question_count": 18,
+    "order_index": 23
+  },
+  {
+    "key": "path_en_b2",
+    "language": "en",
+    "level": "B2",
+    "title": "B2 · Abstract arguments",
+    "description": "Mixed path with listening, match, writing and quiz for abstract arguments.",
+    "question_count": 18,
+    "order_index": 24
+  },
+  {
+    "key": "review_en",
+    "language": "en",
+    "level": "A1",
+    "title": "Review mistakes",
+    "description": "Practice the exact questions you missed before.",
+    "question_count": 1,
+    "order_index": 25
+  },
+  {
+    "key": "favorites_en",
+    "language": "en",
+    "level": "A1",
+    "title": "Favorites",
+    "description": "Review the words and phrases you marked as difficult.",
+    "question_count": 1,
+    "order_index": 26
+  },
+  {
+    "key": "flashcards_en",
+    "language": "en",
+    "level": "A1",
+    "title": "Flashcards",
+    "description": "Flip Portuguese and English cards with audio.",
+    "question_count": 40,
+    "order_index": 27
+  },
+  {
+    "key": "audio_library_en",
+    "language": "en",
+    "level": "A1",
+    "title": "Audio library",
+    "description": "Listen by theme: food, family, school, travel and work.",
+    "question_count": 40,
+    "order_index": 28
+  },
+  {
+    "key": "focus_en_a1_match",
+    "language": "en",
+    "level": "A1",
+    "title": "A1 · Match",
+    "description": "Connect Portuguese and English in everyday basics.",
+    "question_count": 14,
+    "order_index": 29
+  },
+  {
+    "key": "focus_en_a1_escrita",
+    "language": "en",
+    "level": "A1",
+    "title": "A1 · Writing",
+    "description": "Write full answers for everyday basics.",
+    "question_count": 14,
+    "order_index": 30
+  },
+  {
+    "key": "focus_en_a1_escuta",
+    "language": "en",
+    "level": "A1",
+    "title": "A1 · Listening",
+    "description": "Listen and answer with everyday basics.",
+    "question_count": 14,
+    "order_index": 31
+  },
+  {
+    "key": "focus_en_a1_multipla",
+    "language": "en",
+    "level": "A1",
+    "title": "A1 · Multiple choice",
+    "description": "Choose the right answer in everyday basics.",
+    "question_count": 14,
+    "order_index": 32
+  },
+  {
+    "key": "focus_en_a1_ditado",
+    "language": "en",
+    "level": "A1",
+    "title": "A1 · Dictation",
+    "description": "Listen and type full sentences in everyday basics.",
+    "question_count": 14,
+    "order_index": 33
+  },
+  {
+    "key": "focus_en_a1_imagem",
+    "language": "en",
+    "level": "A1",
+    "title": "A1 · Image + vocabulary",
+    "description": "Use images to remember vocabulary in everyday basics.",
+    "question_count": 14,
+    "order_index": 34
+  },
+  {
+    "key": "focus_en_a1_ordenar",
+    "language": "en",
+    "level": "A1",
+    "title": "A1 · Sentence order",
+    "description": "Build full sentences in the right order for everyday basics.",
+    "question_count": 14,
+    "order_index": 35
+  },
+  {
+    "key": "focus_en_a1_banco",
+    "language": "en",
+    "level": "A1",
+    "title": "A1 · Word bank",
+    "description": "Complete phrases using a word bank for everyday basics.",
+    "question_count": 14,
+    "order_index": 36
+  },
+  {
+    "key": "focus_en_a1_classificar",
+    "language": "en",
+    "level": "A1",
+    "title": "A1 · Classify",
+    "description": "Sort vocabulary and connectors for everyday basics.",
+    "question_count": 14,
+    "order_index": 37
+  },
+  {
+    "key": "focus_en_a1_pronuncia",
+    "language": "en",
+    "level": "A1",
+    "title": "A1 · Pronunciation",
+    "description": "Speak full sentences aloud for everyday basics.",
+    "question_count": 14,
+    "order_index": 38
+  },
+  {
+    "key": "focus_en_a1_prova",
+    "language": "en",
+    "level": "A1",
+    "title": "A1 · Exam mode",
+    "description": "Take a no-hint exam with a final grade in everyday basics.",
+    "question_count": 14,
+    "order_index": 39
+  },
+  {
+    "key": "focus_en_a2_match",
+    "language": "en",
+    "level": "A2",
+    "title": "A2 · Match",
+    "description": "Connect Portuguese and English in daily routines.",
+    "question_count": 14,
+    "order_index": 40
+  },
+  {
+    "key": "focus_en_a2_escrita",
+    "language": "en",
+    "level": "A2",
+    "title": "A2 · Writing",
+    "description": "Write full answers for daily routines.",
+    "question_count": 14,
+    "order_index": 41
+  },
+  {
+    "key": "focus_en_a2_escuta",
+    "language": "en",
+    "level": "A2",
+    "title": "A2 · Listening",
+    "description": "Listen and answer with daily routines.",
+    "question_count": 14,
+    "order_index": 42
+  },
+  {
+    "key": "focus_en_a2_multipla",
+    "language": "en",
+    "level": "A2",
+    "title": "A2 · Multiple choice",
+    "description": "Choose the right answer in daily routines.",
+    "question_count": 14,
+    "order_index": 43
+  },
+  {
+    "key": "focus_en_a2_ditado",
+    "language": "en",
+    "level": "A2",
+    "title": "A2 · Dictation",
+    "description": "Listen and type full sentences in daily routines.",
+    "question_count": 14,
+    "order_index": 44
+  },
+  {
+    "key": "focus_en_a2_imagem",
+    "language": "en",
+    "level": "A2",
+    "title": "A2 · Image + vocabulary",
+    "description": "Use images to remember vocabulary in daily routines.",
+    "question_count": 14,
+    "order_index": 45
+  },
+  {
+    "key": "focus_en_a2_ordenar",
+    "language": "en",
+    "level": "A2",
+    "title": "A2 · Sentence order",
+    "description": "Build full sentences in the right order for daily routines.",
+    "question_count": 14,
+    "order_index": 46
+  },
+  {
+    "key": "focus_en_a2_banco",
+    "language": "en",
+    "level": "A2",
+    "title": "A2 · Word bank",
+    "description": "Complete phrases using a word bank for daily routines.",
+    "question_count": 14,
+    "order_index": 47
+  },
+  {
+    "key": "focus_en_a2_classificar",
+    "language": "en",
+    "level": "A2",
+    "title": "A2 · Classify",
+    "description": "Sort vocabulary and connectors for daily routines.",
+    "question_count": 14,
+    "order_index": 48
+  },
+  {
+    "key": "focus_en_a2_pronuncia",
+    "language": "en",
+    "level": "A2",
+    "title": "A2 · Pronunciation",
+    "description": "Speak full sentences aloud for daily routines.",
+    "question_count": 14,
+    "order_index": 49
+  },
+  {
+    "key": "focus_en_a2_prova",
+    "language": "en",
+    "level": "A2",
+    "title": "A2 · Exam mode",
+    "description": "Take a no-hint exam with a final grade in daily routines.",
+    "question_count": 14,
+    "order_index": 50
+  },
+  {
+    "key": "focus_en_b1_match",
+    "language": "en",
+    "level": "B1",
+    "title": "B1 · Match",
+    "description": "Connect Portuguese and English in opinions and experiences.",
+    "question_count": 14,
+    "order_index": 51
+  },
+  {
+    "key": "focus_en_b1_escrita",
+    "language": "en",
+    "level": "B1",
+    "title": "B1 · Writing",
+    "description": "Write full answers for opinions and experiences.",
+    "question_count": 14,
+    "order_index": 52
+  },
+  {
+    "key": "focus_en_b1_escuta",
+    "language": "en",
+    "level": "B1",
+    "title": "B1 · Listening",
+    "description": "Listen and answer with opinions and experiences.",
+    "question_count": 14,
+    "order_index": 53
+  },
+  {
+    "key": "focus_en_b1_multipla",
+    "language": "en",
+    "level": "B1",
+    "title": "B1 · Multiple choice",
+    "description": "Choose the right answer in opinions and experiences.",
+    "question_count": 14,
+    "order_index": 54
+  },
+  {
+    "key": "focus_en_b1_ditado",
+    "language": "en",
+    "level": "B1",
+    "title": "B1 · Dictation",
+    "description": "Listen and type full sentences in opinions and experiences.",
+    "question_count": 14,
+    "order_index": 55
+  },
+  {
+    "key": "focus_en_b1_imagem",
+    "language": "en",
+    "level": "B1",
+    "title": "B1 · Image + vocabulary",
+    "description": "Use images to remember vocabulary in opinions and experiences.",
+    "question_count": 14,
+    "order_index": 56
+  },
+  {
+    "key": "focus_en_b1_ordenar",
+    "language": "en",
+    "level": "B1",
+    "title": "B1 · Sentence order",
+    "description": "Build full sentences in the right order for opinions and experiences.",
+    "question_count": 14,
+    "order_index": 57
+  },
+  {
+    "key": "focus_en_b1_banco",
+    "language": "en",
+    "level": "B1",
+    "title": "B1 · Word bank",
+    "description": "Complete phrases using a word bank for opinions and experiences.",
+    "question_count": 14,
+    "order_index": 58
+  },
+  {
+    "key": "focus_en_b1_classificar",
+    "language": "en",
+    "level": "B1",
+    "title": "B1 · Classify",
+    "description": "Sort vocabulary and connectors for opinions and experiences.",
+    "question_count": 14,
+    "order_index": 59
+  },
+  {
+    "key": "focus_en_b1_pronuncia",
+    "language": "en",
+    "level": "B1",
+    "title": "B1 · Pronunciation",
+    "description": "Speak full sentences aloud for opinions and experiences.",
+    "question_count": 14,
+    "order_index": 60
+  },
+  {
+    "key": "focus_en_b1_prova",
+    "language": "en",
+    "level": "B1",
+    "title": "B1 · Exam mode",
+    "description": "Take a no-hint exam with a final grade in opinions and experiences.",
+    "question_count": 14,
+    "order_index": 61
+  },
+  {
+    "key": "focus_en_b2_match",
+    "language": "en",
+    "level": "B2",
+    "title": "B2 · Match",
+    "description": "Connect Portuguese and English in abstract arguments.",
+    "question_count": 14,
+    "order_index": 62
+  },
+  {
+    "key": "focus_en_b2_escrita",
+    "language": "en",
+    "level": "B2",
+    "title": "B2 · Writing",
+    "description": "Write full answers for abstract arguments.",
+    "question_count": 14,
+    "order_index": 63
+  },
+  {
+    "key": "focus_en_b2_escuta",
+    "language": "en",
+    "level": "B2",
+    "title": "B2 · Listening",
+    "description": "Listen and answer with abstract arguments.",
+    "question_count": 14,
+    "order_index": 64
+  },
+  {
+    "key": "focus_en_b2_multipla",
+    "language": "en",
+    "level": "B2",
+    "title": "B2 · Multiple choice",
+    "description": "Choose the right answer in abstract arguments.",
+    "question_count": 14,
+    "order_index": 65
+  },
+  {
+    "key": "focus_en_b2_ditado",
+    "language": "en",
+    "level": "B2",
+    "title": "B2 · Dictation",
+    "description": "Listen and type full sentences in abstract arguments.",
+    "question_count": 14,
+    "order_index": 66
+  },
+  {
+    "key": "focus_en_b2_imagem",
+    "language": "en",
+    "level": "B2",
+    "title": "B2 · Image + vocabulary",
+    "description": "Use images to remember vocabulary in abstract arguments.",
+    "question_count": 14,
+    "order_index": 67
+  },
+  {
+    "key": "focus_en_b2_ordenar",
+    "language": "en",
+    "level": "B2",
+    "title": "B2 · Sentence order",
+    "description": "Build full sentences in the right order for abstract arguments.",
+    "question_count": 14,
+    "order_index": 68
+  },
+  {
+    "key": "focus_en_b2_banco",
+    "language": "en",
+    "level": "B2",
+    "title": "B2 · Word bank",
+    "description": "Complete phrases using a word bank for abstract arguments.",
+    "question_count": 14,
+    "order_index": 69
+  },
+  {
+    "key": "focus_en_b2_classificar",
+    "language": "en",
+    "level": "B2",
+    "title": "B2 · Classify",
+    "description": "Sort vocabulary and connectors for abstract arguments.",
+    "question_count": 14,
+    "order_index": 70
+  },
+  {
+    "key": "focus_en_b2_pronuncia",
+    "language": "en",
+    "level": "B2",
+    "title": "B2 · Pronunciation",
+    "description": "Speak full sentences aloud for abstract arguments.",
+    "question_count": 14,
+    "order_index": 71
+  },
+  {
+    "key": "focus_en_b2_prova",
+    "language": "en",
+    "level": "B2",
+    "title": "B2 · Exam mode",
+    "description": "Take a no-hint exam with a final grade in abstract arguments.",
+    "question_count": 14,
+    "order_index": 72
+  },
+  {
+    "key": "saludos_es",
+    "language": "es",
+    "level": "A1",
+    "title": "Saludos",
+    "description": "Practica saludos y despedidas.",
+    "question_count": 5,
+    "order_index": 1
+  },
+  {
+    "key": "ser_es",
+    "language": "es",
+    "level": "A1",
+    "title": "Verbo ser",
+    "description": "Conjuga el verbo ser.",
+    "question_count": 8,
+    "order_index": 2
+  },
+  {
+    "key": "colores_es",
+    "language": "es",
+    "level": "A1",
+    "title": "Colores",
+    "description": "Reconoce y escribe colores.",
+    "question_count": 5,
+    "order_index": 3
+  },
+  {
+    "key": "numeros_es",
+    "language": "es",
+    "level": "A1",
+    "title": "Números 1-20",
+    "description": "Practica números básicos.",
+    "question_count": 5,
+    "order_index": 4
+  },
+  {
+    "key": "familia_es",
+    "language": "es",
+    "level": "A1",
+    "title": "Familia",
+    "description": "Aprende vocabulario familiar.",
+    "question_count": 5,
+    "order_index": 5
+  },
+  {
+    "key": "aula_es",
+    "language": "es",
+    "level": "A1",
+    "title": "Objetos del aula",
+    "description": "Nombra objetos de clase.",
+    "question_count": 5,
+    "order_index": 6
+  },
+  {
+    "key": "articulos_es",
+    "language": "es",
+    "level": "A1",
+    "title": "Artículos",
+    "description": "Elige el, la, un y una.",
+    "question_count": 5,
+    "order_index": 7
+  },
+  {
+    "key": "pronombres_es",
+    "language": "es",
+    "level": "A1",
+    "title": "Pronombres",
+    "description": "Usa yo, tú, él, ella y nosotros.",
+    "question_count": 5,
+    "order_index": 8
+  },
+  {
+    "key": "estar_es",
+    "language": "es",
+    "level": "A1",
+    "title": "Verbo estar",
+    "description": "Practica estar para lugar y estado.",
+    "question_count": 5,
+    "order_index": 9
+  },
+  {
+    "key": "dias_es",
+    "language": "es",
+    "level": "A1",
+    "title": "Días de la semana",
+    "description": "Ordena y reconoce los días.",
+    "question_count": 5,
+    "order_index": 10
+  },
+  {
+    "key": "comida_es",
+    "language": "es",
+    "level": "A1",
+    "title": "Comida",
+    "description": "Practica alimentos comunes.",
+    "question_count": 5,
+    "order_index": 11
+  },
+  {
+    "key": "preposiciones_es",
+    "language": "es",
+    "level": "A1",
+    "title": "Preposiciones",
+    "description": "Usa en, sobre, debajo y al lado de.",
+    "question_count": 5,
+    "order_index": 12
+  },
+  {
+    "key": "presente_es",
+    "language": "es",
+    "level": "A1",
+    "title": "Presente regular",
+    "description": "Conjuga verbos regulares.",
+    "question_count": 5,
+    "order_index": 13
+  },
+  {
+    "key": "profesiones_es",
+    "language": "es",
+    "level": "A1",
+    "title": "Profesiones",
+    "description": "Reconoce profesiones comunes.",
+    "question_count": 5,
+    "order_index": 14
+  },
+  {
+    "key": "preguntas_es",
+    "language": "es",
+    "level": "A1",
+    "title": "Preguntas",
+    "description": "Elige palabras interrogativas.",
+    "question_count": 5,
+    "order_index": 15
+  },
+  {
+    "key": "sentence_builder_es",
+    "language": "es",
+    "level": "A1",
+    "title": "Constructor de frases",
+    "description": "Toca las palabras en el orden correcto.",
+    "question_count": 5,
+    "order_index": 16
+  },
+  {
+    "key": "listening_lab_es",
+    "language": "es",
+    "level": "A1",
+    "title": "Laboratorio de escucha",
+    "description": "Escucha, escribe, une y clasifica.",
+    "question_count": 5,
+    "order_index": 17
+  },
+  {
+    "key": "mini_dialogues_es",
+    "language": "es",
+    "level": "A1",
+    "title": "Mini diálogos",
+    "description": "Practica intercambios cortos y útiles.",
+    "question_count": 5,
+    "order_index": 18
+  },
+  {
+    "key": "word_families_es",
+    "language": "es",
+    "level": "A1",
+    "title": "Familias de palabras",
+    "description": "Clasifica y conecta vocabulario.",
+    "question_count": 5,
+    "order_index": 19
+  },
+  {
+    "key": "smart_review_es",
+    "language": "es",
+    "level": "A1",
+    "title": "Repaso activo",
+    "description": "Reto mixto con artículos, orden y parejas.",
+    "question_count": 5,
+    "order_index": 20
+  },
+  {
+    "key": "translation_match_es",
+    "language": "es",
+    "level": "A1",
+    "title": "Juego Português-Español",
+    "description": "Une palabras portuguesas con palabras españolas.",
+    "question_count": 5,
+    "order_index": 21
+  },
+  {
+    "key": "path_es_a2",
+    "language": "es",
+    "level": "A2",
+    "title": "A2 · Rutinas diarias",
+    "description": "Ruta mixta con escucha, match, escritura y prueba: rutinas diarias.",
+    "question_count": 18,
+    "order_index": 22
+  },
+  {
+    "key": "path_es_b1",
+    "language": "es",
+    "level": "B1",
+    "title": "B1 · Opiniones y experiencias",
+    "description": "Ruta mixta con escucha, match, escritura y prueba: opiniones y experiencias.",
+    "question_count": 18,
+    "order_index": 23
+  },
+  {
+    "key": "path_es_b2",
+    "language": "es",
+    "level": "B2",
+    "title": "B2 · Argumentos abstractos",
+    "description": "Ruta mixta con escucha, match, escritura y prueba: argumentos abstractos.",
+    "question_count": 18,
+    "order_index": 24
+  },
+  {
+    "key": "review_es",
+    "language": "es",
+    "level": "A1",
+    "title": "Repasar errores",
+    "description": "Practica automáticamente las preguntas que fallaste.",
+    "question_count": 1,
+    "order_index": 25
+  },
+  {
+    "key": "favorites_es",
+    "language": "es",
+    "level": "A1",
+    "title": "Favoritos",
+    "description": "Repasa palabras y frases marcadas como difíciles.",
+    "question_count": 1,
+    "order_index": 26
+  },
+  {
+    "key": "flashcards_es",
+    "language": "es",
+    "level": "A1",
+    "title": "Flashcards",
+    "description": "Gira tarjetas portugués-español con audio.",
+    "question_count": 40,
+    "order_index": 27
+  },
+  {
+    "key": "audio_library_es",
+    "language": "es",
+    "level": "A1",
+    "title": "Biblioteca de audio",
+    "description": "Escucha por tema: comida, familia, escuela, viaje y trabajo.",
+    "question_count": 40,
+    "order_index": 28
+  },
+  {
+    "key": "focus_es_a1_match",
+    "language": "es",
+    "level": "A1",
+    "title": "A1 · Match",
+    "description": "Une portugués y español: bases cotidianas.",
+    "question_count": 14,
+    "order_index": 29
+  },
+  {
+    "key": "focus_es_a1_escrita",
+    "language": "es",
+    "level": "A1",
+    "title": "A1 · Escritura",
+    "description": "Escribe respuestas completas: bases cotidianas.",
+    "question_count": 14,
+    "order_index": 30
+  },
+  {
+    "key": "focus_es_a1_escuta",
+    "language": "es",
+    "level": "A1",
+    "title": "A1 · Escucha",
+    "description": "Escucha y responde: bases cotidianas.",
+    "question_count": 14,
+    "order_index": 31
+  },
+  {
+    "key": "focus_es_a1_multipla",
+    "language": "es",
+    "level": "A1",
+    "title": "A1 · Opción múltiple",
+    "description": "Elige la respuesta correcta: bases cotidianas.",
+    "question_count": 14,
+    "order_index": 32
+  },
+  {
+    "key": "focus_es_a1_ditado",
+    "language": "es",
+    "level": "A1",
+    "title": "A1 · Dictado",
+    "description": "Escucha y escribe frases completas: bases cotidianas.",
+    "question_count": 14,
+    "order_index": 33
+  },
+  {
+    "key": "focus_es_a1_imagem",
+    "language": "es",
+    "level": "A1",
+    "title": "A1 · Imagen + vocabulario",
+    "description": "Usa imágenes para recordar vocabulario: bases cotidianas.",
+    "question_count": 14,
+    "order_index": 34
+  },
+  {
+    "key": "focus_es_a1_ordenar",
+    "language": "es",
+    "level": "A1",
+    "title": "A1 · Orden de frases",
+    "description": "Ordena frases completas: bases cotidianas.",
+    "question_count": 14,
+    "order_index": 35
+  },
+  {
+    "key": "focus_es_a1_banco",
+    "language": "es",
+    "level": "A1",
+    "title": "A1 · Banco de palabras",
+    "description": "Completa frases con banco de palabras: bases cotidianas.",
+    "question_count": 14,
+    "order_index": 36
+  },
+  {
+    "key": "focus_es_a1_classificar",
+    "language": "es",
+    "level": "A1",
+    "title": "A1 · Clasificar",
+    "description": "Clasifica vocabulario y conectores: bases cotidianas.",
+    "question_count": 14,
+    "order_index": 37
+  },
+  {
+    "key": "focus_es_a1_pronuncia",
+    "language": "es",
+    "level": "A1",
+    "title": "A1 · Pronunciación",
+    "description": "Pronuncia frases completas: bases cotidianas.",
+    "question_count": 14,
+    "order_index": 38
+  },
+  {
+    "key": "focus_es_a1_prova",
+    "language": "es",
+    "level": "A1",
+    "title": "A1 · Modo prueba",
+    "description": "Haz una prueba sin pistas con nota final: bases cotidianas.",
+    "question_count": 14,
+    "order_index": 39
+  },
+  {
+    "key": "focus_es_a2_match",
+    "language": "es",
+    "level": "A2",
+    "title": "A2 · Match",
+    "description": "Une portugués y español: rutinas diarias.",
+    "question_count": 14,
+    "order_index": 40
+  },
+  {
+    "key": "focus_es_a2_escrita",
+    "language": "es",
+    "level": "A2",
+    "title": "A2 · Escritura",
+    "description": "Escribe respuestas completas: rutinas diarias.",
+    "question_count": 14,
+    "order_index": 41
+  },
+  {
+    "key": "focus_es_a2_escuta",
+    "language": "es",
+    "level": "A2",
+    "title": "A2 · Escucha",
+    "description": "Escucha y responde: rutinas diarias.",
+    "question_count": 14,
+    "order_index": 42
+  },
+  {
+    "key": "focus_es_a2_multipla",
+    "language": "es",
+    "level": "A2",
+    "title": "A2 · Opción múltiple",
+    "description": "Elige la respuesta correcta: rutinas diarias.",
+    "question_count": 14,
+    "order_index": 43
+  },
+  {
+    "key": "focus_es_a2_ditado",
+    "language": "es",
+    "level": "A2",
+    "title": "A2 · Dictado",
+    "description": "Escucha y escribe frases completas: rutinas diarias.",
+    "question_count": 14,
+    "order_index": 44
+  },
+  {
+    "key": "focus_es_a2_imagem",
+    "language": "es",
+    "level": "A2",
+    "title": "A2 · Imagen + vocabulario",
+    "description": "Usa imágenes para recordar vocabulario: rutinas diarias.",
+    "question_count": 14,
+    "order_index": 45
+  },
+  {
+    "key": "focus_es_a2_ordenar",
+    "language": "es",
+    "level": "A2",
+    "title": "A2 · Orden de frases",
+    "description": "Ordena frases completas: rutinas diarias.",
+    "question_count": 14,
+    "order_index": 46
+  },
+  {
+    "key": "focus_es_a2_banco",
+    "language": "es",
+    "level": "A2",
+    "title": "A2 · Banco de palabras",
+    "description": "Completa frases con banco de palabras: rutinas diarias.",
+    "question_count": 14,
+    "order_index": 47
+  },
+  {
+    "key": "focus_es_a2_classificar",
+    "language": "es",
+    "level": "A2",
+    "title": "A2 · Clasificar",
+    "description": "Clasifica vocabulario y conectores: rutinas diarias.",
+    "question_count": 14,
+    "order_index": 48
+  },
+  {
+    "key": "focus_es_a2_pronuncia",
+    "language": "es",
+    "level": "A2",
+    "title": "A2 · Pronunciación",
+    "description": "Pronuncia frases completas: rutinas diarias.",
+    "question_count": 14,
+    "order_index": 49
+  },
+  {
+    "key": "focus_es_a2_prova",
+    "language": "es",
+    "level": "A2",
+    "title": "A2 · Modo prueba",
+    "description": "Haz una prueba sin pistas con nota final: rutinas diarias.",
+    "question_count": 14,
+    "order_index": 50
+  },
+  {
+    "key": "focus_es_b1_match",
+    "language": "es",
+    "level": "B1",
+    "title": "B1 · Match",
+    "description": "Une portugués y español: opiniones y experiencias.",
+    "question_count": 14,
+    "order_index": 51
+  },
+  {
+    "key": "focus_es_b1_escrita",
+    "language": "es",
+    "level": "B1",
+    "title": "B1 · Escritura",
+    "description": "Escribe respuestas completas: opiniones y experiencias.",
+    "question_count": 14,
+    "order_index": 52
+  },
+  {
+    "key": "focus_es_b1_escuta",
+    "language": "es",
+    "level": "B1",
+    "title": "B1 · Escucha",
+    "description": "Escucha y responde: opiniones y experiencias.",
+    "question_count": 14,
+    "order_index": 53
+  },
+  {
+    "key": "focus_es_b1_multipla",
+    "language": "es",
+    "level": "B1",
+    "title": "B1 · Opción múltiple",
+    "description": "Elige la respuesta correcta: opiniones y experiencias.",
+    "question_count": 14,
+    "order_index": 54
+  },
+  {
+    "key": "focus_es_b1_ditado",
+    "language": "es",
+    "level": "B1",
+    "title": "B1 · Dictado",
+    "description": "Escucha y escribe frases completas: opiniones y experiencias.",
+    "question_count": 14,
+    "order_index": 55
+  },
+  {
+    "key": "focus_es_b1_imagem",
+    "language": "es",
+    "level": "B1",
+    "title": "B1 · Imagen + vocabulario",
+    "description": "Usa imágenes para recordar vocabulario: opiniones y experiencias.",
+    "question_count": 14,
+    "order_index": 56
+  },
+  {
+    "key": "focus_es_b1_ordenar",
+    "language": "es",
+    "level": "B1",
+    "title": "B1 · Orden de frases",
+    "description": "Ordena frases completas: opiniones y experiencias.",
+    "question_count": 14,
+    "order_index": 57
+  },
+  {
+    "key": "focus_es_b1_banco",
+    "language": "es",
+    "level": "B1",
+    "title": "B1 · Banco de palabras",
+    "description": "Completa frases con banco de palabras: opiniones y experiencias.",
+    "question_count": 14,
+    "order_index": 58
+  },
+  {
+    "key": "focus_es_b1_classificar",
+    "language": "es",
+    "level": "B1",
+    "title": "B1 · Clasificar",
+    "description": "Clasifica vocabulario y conectores: opiniones y experiencias.",
+    "question_count": 14,
+    "order_index": 59
+  },
+  {
+    "key": "focus_es_b1_pronuncia",
+    "language": "es",
+    "level": "B1",
+    "title": "B1 · Pronunciación",
+    "description": "Pronuncia frases completas: opiniones y experiencias.",
+    "question_count": 14,
+    "order_index": 60
+  },
+  {
+    "key": "focus_es_b1_prova",
+    "language": "es",
+    "level": "B1",
+    "title": "B1 · Modo prueba",
+    "description": "Haz una prueba sin pistas con nota final: opiniones y experiencias.",
+    "question_count": 14,
+    "order_index": 61
+  },
+  {
+    "key": "focus_es_b2_match",
+    "language": "es",
+    "level": "B2",
+    "title": "B2 · Match",
+    "description": "Une portugués y español: argumentos abstractos.",
+    "question_count": 14,
+    "order_index": 62
+  },
+  {
+    "key": "focus_es_b2_escrita",
+    "language": "es",
+    "level": "B2",
+    "title": "B2 · Escritura",
+    "description": "Escribe respuestas completas: argumentos abstractos.",
+    "question_count": 14,
+    "order_index": 63
+  },
+  {
+    "key": "focus_es_b2_escuta",
+    "language": "es",
+    "level": "B2",
+    "title": "B2 · Escucha",
+    "description": "Escucha y responde: argumentos abstractos.",
+    "question_count": 14,
+    "order_index": 64
+  },
+  {
+    "key": "focus_es_b2_multipla",
+    "language": "es",
+    "level": "B2",
+    "title": "B2 · Opción múltiple",
+    "description": "Elige la respuesta correcta: argumentos abstractos.",
+    "question_count": 14,
+    "order_index": 65
+  },
+  {
+    "key": "focus_es_b2_ditado",
+    "language": "es",
+    "level": "B2",
+    "title": "B2 · Dictado",
+    "description": "Escucha y escribe frases completas: argumentos abstractos.",
+    "question_count": 14,
+    "order_index": 66
+  },
+  {
+    "key": "focus_es_b2_imagem",
+    "language": "es",
+    "level": "B2",
+    "title": "B2 · Imagen + vocabulario",
+    "description": "Usa imágenes para recordar vocabulario: argumentos abstractos.",
+    "question_count": 14,
+    "order_index": 67
+  },
+  {
+    "key": "focus_es_b2_ordenar",
+    "language": "es",
+    "level": "B2",
+    "title": "B2 · Orden de frases",
+    "description": "Ordena frases completas: argumentos abstractos.",
+    "question_count": 14,
+    "order_index": 68
+  },
+  {
+    "key": "focus_es_b2_banco",
+    "language": "es",
+    "level": "B2",
+    "title": "B2 · Banco de palabras",
+    "description": "Completa frases con banco de palabras: argumentos abstractos.",
+    "question_count": 14,
+    "order_index": 69
+  },
+  {
+    "key": "focus_es_b2_classificar",
+    "language": "es",
+    "level": "B2",
+    "title": "B2 · Clasificar",
+    "description": "Clasifica vocabulario y conectores: argumentos abstractos.",
+    "question_count": 14,
+    "order_index": 70
+  },
+  {
+    "key": "focus_es_b2_pronuncia",
+    "language": "es",
+    "level": "B2",
+    "title": "B2 · Pronunciación",
+    "description": "Pronuncia frases completas: argumentos abstractos.",
+    "question_count": 14,
+    "order_index": 71
+  },
+  {
+    "key": "focus_es_b2_prova",
+    "language": "es",
+    "level": "B2",
+    "title": "B2 · Modo prueba",
+    "description": "Haz una prueba sin pistas con nota final: argumentos abstractos.",
+    "question_count": 14,
+    "order_index": 72
+  },
+  {
+    "key": "verb_fr",
+    "language": "fr",
+    "level": "A1",
+    "title": "Verbe être",
+    "description": "Conjuguez le verbe être.",
+    "question_count": 5,
+    "order_index": 1
+  },
+  {
+    "key": "neg_fr",
+    "language": "fr",
+    "level": "A1",
+    "title": "Négation",
+    "description": "Formez des phrases négatives.",
+    "question_count": 3,
+    "order_index": 2
+  },
+  {
+    "key": "q_fr",
+    "language": "fr",
+    "level": "A1",
+    "title": "Questions",
+    "description": "Choisissez le bon mot interrogatif.",
+    "question_count": 3,
+    "order_index": 3
+  },
+  {
+    "key": "articles_fr",
+    "language": "fr",
+    "level": "A1",
+    "title": "Articles",
+    "description": "Travaillez les articles définis et indéfinis.",
+    "question_count": 8,
+    "order_index": 4
+  },
+  {
+    "key": "possessifs_fr",
+    "language": "fr",
+    "level": "A1",
+    "title": "Adjectifs possessifs",
+    "description": "Choisissez mon, ma, mes et autres possessifs.",
+    "question_count": 8,
+    "order_index": 5
+  },
+  {
+    "key": "couleurs_fr",
+    "language": "fr",
+    "level": "A1",
+    "title": "Couleurs",
+    "description": "Reconnaissez et écrivez les couleurs.",
+    "question_count": 10,
+    "order_index": 6
+  },
+  {
+    "key": "nombres_fr",
+    "language": "fr",
+    "level": "A1",
+    "title": "Nombres 1-20",
+    "description": "Écoutez, lisez et écrivez les nombres.",
+    "question_count": 5,
+    "order_index": 7
+  },
+  {
+    "key": "famille_fr",
+    "language": "fr",
+    "level": "A1",
+    "title": "Famille",
+    "description": "Apprenez les mots de la famille.",
+    "question_count": 5,
+    "order_index": 8
+  },
+  {
+    "key": "classe_fr",
+    "language": "fr",
+    "level": "A1",
+    "title": "Objets de classe",
+    "description": "Nommez les objets scolaires.",
+    "question_count": 5,
+    "order_index": 9
+  },
+  {
+    "key": "prepositions_fr",
+    "language": "fr",
+    "level": "A1",
+    "title": "Prépositions",
+    "description": "Utilisez dans, sur, sous et à côté de.",
+    "question_count": 5,
+    "order_index": 10
+  },
+  {
+    "key": "jours_fr",
+    "language": "fr",
+    "level": "A1",
+    "title": "Jours de la semaine",
+    "description": "Pratiquez les jours.",
+    "question_count": 5,
+    "order_index": 11
+  },
+  {
+    "key": "present_fr",
+    "language": "fr",
+    "level": "A1",
+    "title": "Présent régulier",
+    "description": "Conjuguez les verbes réguliers simples.",
+    "question_count": 5,
+    "order_index": 12
+  },
+  {
+    "key": "nourriture_fr",
+    "language": "fr",
+    "level": "A1",
+    "title": "Nourriture",
+    "description": "Pratiquez le vocabulaire des aliments.",
+    "question_count": 5,
+    "order_index": 13
+  },
+  {
+    "key": "salutations_fr",
+    "language": "fr",
+    "level": "A1",
+    "title": "Salutations",
+    "description": "Utilisez les salutations de base.",
+    "question_count": 5,
+    "order_index": 14
+  },
+  {
+    "key": "professions_fr",
+    "language": "fr",
+    "level": "A1",
+    "title": "Professions",
+    "description": "Reconnaissez les métiers courants.",
+    "question_count": 5,
+    "order_index": 15
+  },
+  {
+    "key": "phrase_builder_fr",
+    "language": "fr",
+    "level": "A1",
+    "title": "Atelier de phrases",
+    "description": "Touchez les mots dans le bon ordre.",
+    "question_count": 5,
+    "order_index": 16
+  },
+  {
+    "key": "listening_lab_fr",
+    "language": "fr",
+    "level": "A1",
+    "title": "Laboratoire d'écoute",
+    "description": "Écoutez, écrivez, associez et classez.",
+    "question_count": 5,
+    "order_index": 17
+  },
+  {
+    "key": "mini_dialogues_fr",
+    "language": "fr",
+    "level": "A1",
+    "title": "Mini dialogues",
+    "description": "Pratiquez de petits échanges utiles.",
+    "question_count": 5,
+    "order_index": 18
+  },
+  {
+    "key": "word_families_fr",
+    "language": "fr",
+    "level": "A1",
+    "title": "Familles de mots",
+    "description": "Classez et connectez le vocabulaire.",
+    "question_count": 5,
+    "order_index": 19
+  },
+  {
+    "key": "smart_review_fr",
+    "language": "fr",
+    "level": "A1",
+    "title": "Révision active",
+    "description": "Défi mixte avec articles, ordre et paires.",
+    "question_count": 5,
+    "order_index": 20
+  },
+  {
+    "key": "translation_match_fr",
+    "language": "fr",
+    "level": "A1",
+    "title": "Jeu Português-Français",
+    "description": "Associez les mots portugais aux mots français.",
+    "question_count": 5,
+    "order_index": 21
+  },
+  {
+    "key": "path_fr_a2",
+    "language": "fr",
+    "level": "A2",
+    "title": "A2 · Routines quotidiennes",
+    "description": "Parcours mixte avec écoute, match, écriture et quiz: routines quotidiennes.",
+    "question_count": 18,
+    "order_index": 22
+  },
+  {
+    "key": "path_fr_b1",
+    "language": "fr",
+    "level": "B1",
+    "title": "B1 · Opinions et expériences",
+    "description": "Parcours mixte avec écoute, match, écriture et quiz: opinions et expériences.",
+    "question_count": 18,
+    "order_index": 23
+  },
+  {
+    "key": "path_fr_b2",
+    "language": "fr",
+    "level": "B2",
+    "title": "B2 · Arguments abstraits",
+    "description": "Parcours mixte avec écoute, match, écriture et quiz: arguments abstraits.",
+    "question_count": 18,
+    "order_index": 24
+  },
+  {
+    "key": "review_fr",
+    "language": "fr",
+    "level": "A1",
+    "title": "Réviser les erreurs",
+    "description": "Retravaillez automatiquement les questions manquées.",
+    "question_count": 1,
+    "order_index": 25
+  },
+  {
+    "key": "favorites_fr",
+    "language": "fr",
+    "level": "A1",
+    "title": "Favoris",
+    "description": "Revoyez les mots et phrases marqués difficiles.",
+    "question_count": 1,
+    "order_index": 26
+  },
+  {
+    "key": "flashcards_fr",
+    "language": "fr",
+    "level": "A1",
+    "title": "Flashcards",
+    "description": "Retournez des cartes portugais-français avec audio.",
+    "question_count": 40,
+    "order_index": 27
+  },
+  {
+    "key": "audio_library_fr",
+    "language": "fr",
+    "level": "A1",
+    "title": "Bibliothèque audio",
+    "description": "Écoutez par thème: nourriture, famille, école, voyage et travail.",
+    "question_count": 40,
+    "order_index": 28
+  },
+  {
+    "key": "focus_fr_a1_match",
+    "language": "fr",
+    "level": "A1",
+    "title": "A1 · Match",
+    "description": "Associez le portugais et le français: bases du quotidien.",
+    "question_count": 14,
+    "order_index": 29
+  },
+  {
+    "key": "focus_fr_a1_escrita",
+    "language": "fr",
+    "level": "A1",
+    "title": "A1 · Écriture",
+    "description": "Écrivez des réponses complètes: bases du quotidien.",
+    "question_count": 14,
+    "order_index": 30
+  },
+  {
+    "key": "focus_fr_a1_escuta",
+    "language": "fr",
+    "level": "A1",
+    "title": "A1 · Écoute",
+    "description": "Écoutez et répondez: bases du quotidien.",
+    "question_count": 14,
+    "order_index": 31
+  },
+  {
+    "key": "focus_fr_a1_multipla",
+    "language": "fr",
+    "level": "A1",
+    "title": "A1 · Choix multiple",
+    "description": "Choisissez la bonne réponse: bases du quotidien.",
+    "question_count": 14,
+    "order_index": 32
+  },
+  {
+    "key": "focus_fr_a1_ditado",
+    "language": "fr",
+    "level": "A1",
+    "title": "A1 · Dictée",
+    "description": "Écoutez et écrivez des phrases complètes: bases du quotidien.",
+    "question_count": 14,
+    "order_index": 33
+  },
+  {
+    "key": "focus_fr_a1_imagem",
+    "language": "fr",
+    "level": "A1",
+    "title": "A1 · Image + vocabulaire",
+    "description": "Utilisez des images pour retenir le vocabulaire: bases du quotidien.",
+    "question_count": 14,
+    "order_index": 34
+  },
+  {
+    "key": "focus_fr_a1_ordenar",
+    "language": "fr",
+    "level": "A1",
+    "title": "A1 · Ordre des phrases",
+    "description": "Remettez des phrases complètes dans l ordre: bases du quotidien.",
+    "question_count": 14,
+    "order_index": 35
+  },
+  {
+    "key": "focus_fr_a1_banco",
+    "language": "fr",
+    "level": "A1",
+    "title": "A1 · Banque de mots",
+    "description": "Complétez des phrases avec une banque de mots: bases du quotidien.",
+    "question_count": 14,
+    "order_index": 36
+  },
+  {
+    "key": "focus_fr_a1_classificar",
+    "language": "fr",
+    "level": "A1",
+    "title": "A1 · Classer",
+    "description": "Classez le vocabulaire et les connecteurs: bases du quotidien.",
+    "question_count": 14,
+    "order_index": 37
+  },
+  {
+    "key": "focus_fr_a1_pronuncia",
+    "language": "fr",
+    "level": "A1",
+    "title": "A1 · Prononciation",
+    "description": "Prononcez des phrases complètes: bases du quotidien.",
+    "question_count": 14,
+    "order_index": 38
+  },
+  {
+    "key": "focus_fr_a1_prova",
+    "language": "fr",
+    "level": "A1",
+    "title": "A1 · Mode examen",
+    "description": "Passez un examen sans indice avec note finale: bases du quotidien.",
+    "question_count": 14,
+    "order_index": 39
+  },
+  {
+    "key": "focus_fr_a2_match",
+    "language": "fr",
+    "level": "A2",
+    "title": "A2 · Match",
+    "description": "Associez le portugais et le français: routines quotidiennes.",
+    "question_count": 14,
+    "order_index": 40
+  },
+  {
+    "key": "focus_fr_a2_escrita",
+    "language": "fr",
+    "level": "A2",
+    "title": "A2 · Écriture",
+    "description": "Écrivez des réponses complètes: routines quotidiennes.",
+    "question_count": 14,
+    "order_index": 41
+  },
+  {
+    "key": "focus_fr_a2_escuta",
+    "language": "fr",
+    "level": "A2",
+    "title": "A2 · Écoute",
+    "description": "Écoutez et répondez: routines quotidiennes.",
+    "question_count": 14,
+    "order_index": 42
+  },
+  {
+    "key": "focus_fr_a2_multipla",
+    "language": "fr",
+    "level": "A2",
+    "title": "A2 · Choix multiple",
+    "description": "Choisissez la bonne réponse: routines quotidiennes.",
+    "question_count": 14,
+    "order_index": 43
+  },
+  {
+    "key": "focus_fr_a2_ditado",
+    "language": "fr",
+    "level": "A2",
+    "title": "A2 · Dictée",
+    "description": "Écoutez et écrivez des phrases complètes: routines quotidiennes.",
+    "question_count": 14,
+    "order_index": 44
+  },
+  {
+    "key": "focus_fr_a2_imagem",
+    "language": "fr",
+    "level": "A2",
+    "title": "A2 · Image + vocabulaire",
+    "description": "Utilisez des images pour retenir le vocabulaire: routines quotidiennes.",
+    "question_count": 14,
+    "order_index": 45
+  },
+  {
+    "key": "focus_fr_a2_ordenar",
+    "language": "fr",
+    "level": "A2",
+    "title": "A2 · Ordre des phrases",
+    "description": "Remettez des phrases complètes dans l ordre: routines quotidiennes.",
+    "question_count": 14,
+    "order_index": 46
+  },
+  {
+    "key": "focus_fr_a2_banco",
+    "language": "fr",
+    "level": "A2",
+    "title": "A2 · Banque de mots",
+    "description": "Complétez des phrases avec une banque de mots: routines quotidiennes.",
+    "question_count": 14,
+    "order_index": 47
+  },
+  {
+    "key": "focus_fr_a2_classificar",
+    "language": "fr",
+    "level": "A2",
+    "title": "A2 · Classer",
+    "description": "Classez le vocabulaire et les connecteurs: routines quotidiennes.",
+    "question_count": 14,
+    "order_index": 48
+  },
+  {
+    "key": "focus_fr_a2_pronuncia",
+    "language": "fr",
+    "level": "A2",
+    "title": "A2 · Prononciation",
+    "description": "Prononcez des phrases complètes: routines quotidiennes.",
+    "question_count": 14,
+    "order_index": 49
+  },
+  {
+    "key": "focus_fr_a2_prova",
+    "language": "fr",
+    "level": "A2",
+    "title": "A2 · Mode examen",
+    "description": "Passez un examen sans indice avec note finale: routines quotidiennes.",
+    "question_count": 14,
+    "order_index": 50
+  },
+  {
+    "key": "focus_fr_b1_match",
+    "language": "fr",
+    "level": "B1",
+    "title": "B1 · Match",
+    "description": "Associez le portugais et le français: opinions et expériences.",
+    "question_count": 14,
+    "order_index": 51
+  },
+  {
+    "key": "focus_fr_b1_escrita",
+    "language": "fr",
+    "level": "B1",
+    "title": "B1 · Écriture",
+    "description": "Écrivez des réponses complètes: opinions et expériences.",
+    "question_count": 14,
+    "order_index": 52
+  },
+  {
+    "key": "focus_fr_b1_escuta",
+    "language": "fr",
+    "level": "B1",
+    "title": "B1 · Écoute",
+    "description": "Écoutez et répondez: opinions et expériences.",
+    "question_count": 14,
+    "order_index": 53
+  },
+  {
+    "key": "focus_fr_b1_multipla",
+    "language": "fr",
+    "level": "B1",
+    "title": "B1 · Choix multiple",
+    "description": "Choisissez la bonne réponse: opinions et expériences.",
+    "question_count": 14,
+    "order_index": 54
+  },
+  {
+    "key": "focus_fr_b1_ditado",
+    "language": "fr",
+    "level": "B1",
+    "title": "B1 · Dictée",
+    "description": "Écoutez et écrivez des phrases complètes: opinions et expériences.",
+    "question_count": 14,
+    "order_index": 55
+  },
+  {
+    "key": "focus_fr_b1_imagem",
+    "language": "fr",
+    "level": "B1",
+    "title": "B1 · Image + vocabulaire",
+    "description": "Utilisez des images pour retenir le vocabulaire: opinions et expériences.",
+    "question_count": 14,
+    "order_index": 56
+  },
+  {
+    "key": "focus_fr_b1_ordenar",
+    "language": "fr",
+    "level": "B1",
+    "title": "B1 · Ordre des phrases",
+    "description": "Remettez des phrases complètes dans l ordre: opinions et expériences.",
+    "question_count": 14,
+    "order_index": 57
+  },
+  {
+    "key": "focus_fr_b1_banco",
+    "language": "fr",
+    "level": "B1",
+    "title": "B1 · Banque de mots",
+    "description": "Complétez des phrases avec une banque de mots: opinions et expériences.",
+    "question_count": 14,
+    "order_index": 58
+  },
+  {
+    "key": "focus_fr_b1_classificar",
+    "language": "fr",
+    "level": "B1",
+    "title": "B1 · Classer",
+    "description": "Classez le vocabulaire et les connecteurs: opinions et expériences.",
+    "question_count": 14,
+    "order_index": 59
+  },
+  {
+    "key": "focus_fr_b1_pronuncia",
+    "language": "fr",
+    "level": "B1",
+    "title": "B1 · Prononciation",
+    "description": "Prononcez des phrases complètes: opinions et expériences.",
+    "question_count": 14,
+    "order_index": 60
+  },
+  {
+    "key": "focus_fr_b1_prova",
+    "language": "fr",
+    "level": "B1",
+    "title": "B1 · Mode examen",
+    "description": "Passez un examen sans indice avec note finale: opinions et expériences.",
+    "question_count": 14,
+    "order_index": 61
+  },
+  {
+    "key": "focus_fr_b2_match",
+    "language": "fr",
+    "level": "B2",
+    "title": "B2 · Match",
+    "description": "Associez le portugais et le français: arguments abstraits.",
+    "question_count": 14,
+    "order_index": 62
+  },
+  {
+    "key": "focus_fr_b2_escrita",
+    "language": "fr",
+    "level": "B2",
+    "title": "B2 · Écriture",
+    "description": "Écrivez des réponses complètes: arguments abstraits.",
+    "question_count": 14,
+    "order_index": 63
+  },
+  {
+    "key": "focus_fr_b2_escuta",
+    "language": "fr",
+    "level": "B2",
+    "title": "B2 · Écoute",
+    "description": "Écoutez et répondez: arguments abstraits.",
+    "question_count": 14,
+    "order_index": 64
+  },
+  {
+    "key": "focus_fr_b2_multipla",
+    "language": "fr",
+    "level": "B2",
+    "title": "B2 · Choix multiple",
+    "description": "Choisissez la bonne réponse: arguments abstraits.",
+    "question_count": 14,
+    "order_index": 65
+  },
+  {
+    "key": "focus_fr_b2_ditado",
+    "language": "fr",
+    "level": "B2",
+    "title": "B2 · Dictée",
+    "description": "Écoutez et écrivez des phrases complètes: arguments abstraits.",
+    "question_count": 14,
+    "order_index": 66
+  },
+  {
+    "key": "focus_fr_b2_imagem",
+    "language": "fr",
+    "level": "B2",
+    "title": "B2 · Image + vocabulaire",
+    "description": "Utilisez des images pour retenir le vocabulaire: arguments abstraits.",
+    "question_count": 14,
+    "order_index": 67
+  },
+  {
+    "key": "focus_fr_b2_ordenar",
+    "language": "fr",
+    "level": "B2",
+    "title": "B2 · Ordre des phrases",
+    "description": "Remettez des phrases complètes dans l ordre: arguments abstraits.",
+    "question_count": 14,
+    "order_index": 68
+  },
+  {
+    "key": "focus_fr_b2_banco",
+    "language": "fr",
+    "level": "B2",
+    "title": "B2 · Banque de mots",
+    "description": "Complétez des phrases avec une banque de mots: arguments abstraits.",
+    "question_count": 14,
+    "order_index": 69
+  },
+  {
+    "key": "focus_fr_b2_classificar",
+    "language": "fr",
+    "level": "B2",
+    "title": "B2 · Classer",
+    "description": "Classez le vocabulaire et les connecteurs: arguments abstraits.",
+    "question_count": 14,
+    "order_index": 70
+  },
+  {
+    "key": "focus_fr_b2_pronuncia",
+    "language": "fr",
+    "level": "B2",
+    "title": "B2 · Prononciation",
+    "description": "Prononcez des phrases complètes: arguments abstraits.",
+    "question_count": 14,
+    "order_index": 71
+  },
+  {
+    "key": "focus_fr_b2_prova",
+    "language": "fr",
+    "level": "B2",
+    "title": "B2 · Mode examen",
+    "description": "Passez un examen sans indice avec note finale: arguments abstraits.",
+    "question_count": 14,
+    "order_index": 72
+  }
+]

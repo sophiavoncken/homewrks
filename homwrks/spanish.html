@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Homewrks - Español</title>
+    <link rel="stylesheet" href="css/style.css?v=20260701-22">
+    <link rel="icon" href="favicon.svg">
+</head>
+
+<body class="language-page page-spanish">
+
+<main class="container app-shell">
+
+    <div class="lang-switch">
+        <button onclick="voltarHome()">← Inicio</button>
+    </div>
+
+    <p class="eyebrow">Español A1</p>
+    <h1>Homewrks</h1>
+    <p class="student-line" id="studentLine"></p>
+
+    <div class="menu" id="menu">
+        <h2>Elige una actividad</h2>
+        <p class="intro">Practica con corrección inmediata, pistas, audio, escritura, arrastrar y progreso guardado.</p>
+        <div class="activity-list" id="activityList" data-language="es"></div>
+    </div>
+
+    <div id="quiz" style="display:none;">
+        <div class="header">
+            <div>
+                <div class="title" id="tituloAtividade">Practice</div>
+                <div class="question-count" id="contador"></div>
+            </div>
+            <div class="score-pill" id="placar">0</div>
+        </div>
+
+        <div class="progress">
+            <div id="barra"></div>
+        </div>
+
+        <h3 id="pergunta"></h3>
+        <div id="mediaBox"></div>
+        <div id="opcoes"></div>
+
+        <div class="nav-buttons">
+            <button onclick="anterior()">Atrás</button>
+            <button id="hintBtn" onclick="mostrarDica()" type="button">Pista</button>
+            <button id="btn">Verificar</button>
+            <button id="nextBtn" onclick="proxima()">Siguiente</button>
+            <button id="restartBtn" onclick="reiniciar()">Reiniciar</button>
+            <button onclick="voltarMenu()">Menú</button>
+        </div>
+
+        <p id="feedback"></p>
+    </div>
+
+</main>
+
+<script src="js/api.js?v=20260701-22"></script>
+<script src="atividades/espanhol/a1/01-saludos.js?v=20260701-22"></script>
+<script src="atividades/espanhol/a1/02-ser.js?v=20260701-22"></script>
+<script src="atividades/espanhol/a1/03-colores.js?v=20260701-22"></script>
+<script src="atividades/espanhol/a1/04-more-a1.js?v=20260701-22"></script>
+<script src="atividades/interactive-a1.js?v=20260701-22"></script>
+<script src="js/catalog.js?v=20260701-22"></script>
+<script src="js/script.js?v=20260701-22"></script>
+
+<script>
+function voltarHome() {
+    window.location.href = "index.html";
+}
+</script>
+
+</body>
+</html>

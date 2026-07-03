@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 280" role="img" aria-labelledby="title desc">
+  <title id="title">Basic vocabulary</title>
+  <desc id="desc">A house, book, sun and water drop for beginner vocabulary.</desc>
+  <rect width="640" height="280" rx="28" fill="#f8f4ec"/>
+  <circle cx="528" cy="68" r="38" fill="#f4b43f"/>
+  <g fill="none" stroke="#2d5286" stroke-width="12" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M64 148 154 74l90 74"/>
+    <path d="M86 140v84h136v-84"/>
+    <path d="M135 224v-54h42v54"/>
+  </g>
+  <g transform="translate(304 88)">
+    <path d="M0 18c42-22 86-22 128 0v122c-42-22-86-22-128 0z" fill="#ffffff" stroke="#2d5286" stroke-width="10"/>
+    <path d="M64 18v122" stroke="#2d5286" stroke-width="8"/>
+    <path d="M18 48h28M82 48h28M18 82h28M82 82h28" stroke="#f4b43f" stroke-width="8" stroke-linecap="round"/>
+  </g>
+  <path d="M514 142c-30 38-48 64-48 94 0 28 22 46 48 46s48-18 48-46c0-30-18-56-48-94z" fill="#62b6df"/>
+  <circle cx="496" cy="236" r="10" fill="#dff4ff"/>
+  <path d="M34 42c52-30 108-34 162-12" fill="none" stroke="#58a66d" stroke-width="10" stroke-linecap="round"/>
+</svg>

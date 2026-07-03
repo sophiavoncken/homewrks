@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 280" role="img" aria-labelledby="title desc">
+  <title id="title">Family vocabulary</title>
+  <desc id="desc">A simple family group illustration for family words.</desc>
+  <rect width="640" height="280" rx="28" fill="#fff2ea"/>
+  <circle cx="230" cy="94" r="38" fill="#f4b43f"/>
+  <circle cx="322" cy="82" r="44" fill="#62b6df"/>
+  <circle cx="414" cy="102" r="34" fill="#58a66d"/>
+  <path d="M154 234c12-62 54-96 76-96s64 34 76 96" fill="#ffffff" stroke="#2d5286" stroke-width="12" stroke-linecap="round"/>
+  <path d="M242 234c13-72 58-110 80-110s67 38 80 110" fill="#ffffff" stroke="#2d5286" stroke-width="12" stroke-linecap="round"/>
+  <path d="M350 234c10-58 44-88 64-88s54 30 64 88" fill="#ffffff" stroke="#2d5286" stroke-width="12" stroke-linecap="round"/>
+  <path d="M112 64c34-22 72-28 112-16M452 48c38 8 70 28 96 60" fill="none" stroke="#ef7d57" stroke-width="10" stroke-linecap="round"/>
+</svg>
